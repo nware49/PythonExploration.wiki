@@ -1,2 +1,25 @@
-Python Exploration Tasks and Plan for Future
+# Python Exploration Tasks and Plan for Future
+### Initial Stage - Python Comprehension and Skill Development
 - Become familiar with Python Language through online tutorials and courses
+- Install Python, pySerial, and other programs necessary for developing Python code
+- Write basic programs utilizing Python logic and commands, become familiar with attaining and manipulating data
+- Utilize a Raspberry Pi to collect data and write it to a file
+- Learn to collect data from sensors, and also go and retrieve data from sensors
+- Develop basic recovery measures within programming to overcome interferences and or alert user of issues
+- Learn to timestamp data, and create charts of data points
+- Interpolate data in order to be able to determine relationships between data at time points
+- Solidify self recovery schematics, introduce power cycling sensors if connection is lost
+
+### Second Stage - Creation of Web-Based User Interface (WUI)
+- Program for a http web server
+- Send or retrieve data from sensor program, incorporate data and print to screen of web interface
+- Visualization of data - charts
+- Visualization of data - graphs
+- Visualization of data - interface aesthetics
+
+### Final Stage - Interaction with Sensors via Web Interface
+- Allow for interaction between user and sensors
+- Creation of management for sensors
+- & More!
+
+Tentative plan for Python Exploration and Skill Development over the course of Summer 2020.
