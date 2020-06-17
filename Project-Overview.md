@@ -1,4 +1,4 @@
-# Python Exploration Tasks and Plan for Future
+## Python Exploration Tasks and Plan for Future
 ### Initial Stage - Python Comprehension and Skill Development
 - Become familiar with Python Language through online tutorials and courses
 - Install Python, pySerial, and other programs necessary for developing Python code
