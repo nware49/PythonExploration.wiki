@@ -8,3 +8,5 @@
 - If this yields no errors, you have successfully setup pySerial
 - Documentation can be found at this link [https://pythonhosted.org/pyserial/](https://pythonhosted.org/pyserial/)
 - Basic commands include ser = serial.Serial("COM1"), write(), read(), and so on
+## Special Notes
+- In order to send text across serial ports, it must be converted to binary, this can be done by adding a b in front of the string. Ex. b"We did it boys!"
