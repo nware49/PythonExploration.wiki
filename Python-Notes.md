@@ -33,3 +33,14 @@ Most if else statements are similar or the same
 Instead of else if, it is elif
 
 Use a colon after condition Ex. if(x=1):
+
+### New Conditionals:
+with as
+
+### Exception Handling:
+try:
+
+except:
+
+Think of this as a complex if, else statement that can try some thing and find an error.
+I am unsure whether or not the try will actually apply to the program. I don't know if it will define something if you just try it. 
