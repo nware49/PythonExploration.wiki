@@ -4,4 +4,4 @@
 - Needed to run receiving program first
 - Receiving program runs forever, looks for updates, or incoming data to the port
 - Run the sending program, and the sent data will be printed on the screen of the receiving program
-- May want to add an exit option to the first program, to break out of the forever loop
+- May want to add an exit option to the second program, to break out of the forever loop
