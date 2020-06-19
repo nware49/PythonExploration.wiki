@@ -10,3 +10,6 @@
 - Basic commands include ser = serial.Serial("COM1"), write(), read(), and so on
 ## Special Notes
 - In order to send text across serial ports, it must be converted to binary, this can be done by adding a b in front of the string. Ex. b"We did it boys!"
+- When writing data to a serial port, it must be converted to binary, or else the number is treated as a float that defines how many bytes of data are transferred
+- Basically, you need to transfer a binary string
+- There is a finicky issue where b"..." converts the whole line to a binary string
