@@ -1,7 +1,7 @@
 ## Python Exploration Tasks and Plan for Future
 ### Initial Stage - Python Comprehension and Skill Development
 - Become familiar with Python Language through online tutorials and courses - [Python Intro Notes](https://github.com/nware49/PythonExploration/wiki/Python-Notes)
-- Install Python, pySerial, and other programs necessary for developing Python code - [pySerial Notes](https://github.com/nware49/PythonExploration/wiki/pySerial-Notes) - 
+- Install Python, pySerial, and other programs necessary for developing Python code - [pySerial Notes](https://github.com/nware49/PythonExploration/wiki/pySerial-Notes) - [KiTTY Notes](https://github.com/nware49/PythonExploration/wiki/KiTTY-Notes)
 - Write basic programs utilizing Python logic and commands, become familiar with attaining and manipulating data - 
 - Utilize a Raspberry Pi to collect data and write it to a file
 - Learn to collect data from sensors, and also go and retrieve data from sensors
