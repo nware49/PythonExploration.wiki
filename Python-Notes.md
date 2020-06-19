@@ -34,6 +34,10 @@ Instead of else if, it is elif
 
 Use a colon after condition Ex. if(x=1):
 
+while 1: - think of this as the joystick while loop in VEX
+
+while True: - another form of a while loop
+
 ### New Conditionals:
 with as
 
@@ -44,3 +48,32 @@ except:
 
 Think of this as a complex if, else statement that can try some thing and find an error.
 I am unsure whether or not the try will actually apply to the program. I don't know if it will define something if you just try it. 
+
+### Useful Terms and Statements
+import any - imports a library of files and commands
+
+print() - prints anything to the screen
+
+type() - will yield the type of a variable
+
+break - breaks out of a while loop
+
+quit() - one way to end a program, good for except statements
+
+exit() - another way to end a program, good for except statements
+
+split.xString(", ",5) - will split up a string at a determined number of intervals, at each indicating point
+
+### Random Number Tools
+import random - imports these commands
+
+random.random() - between 0 and 1, float
+
+random.randint() - can specify range in parenthesis
+
+random.uniform() - can specify range in parenthesis
+
+
+
+
+
