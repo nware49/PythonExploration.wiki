@@ -7,4 +7,3 @@
 - Receiving program runs forever, looks for updates, or incoming data to the port
 - Run the sending program, and the sent data will be printed on the screen of the receiving program
 - Added a Keyboard Interrupt feature, where Ctrl - C can be pressed, and the program will break out of the while loop and quit running. This feature was added to both programs.
-- 
