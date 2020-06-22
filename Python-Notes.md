@@ -10,6 +10,8 @@ Exponentiation: ** Ex. (4**3) yields 64
 
 Modulo: % A type of division that yields the remainder. Ex. (21%4) yields 1
 
+import math - allows for a wide variety of operations to be used, trig functions for example
+
 ### Variables:
 Semicolons are gone?!
 
@@ -62,7 +64,13 @@ quit() - one way to end a program, good for except statements
 
 exit() - another way to end a program, good for except statements
 
-split.xString(", ",5) - will split up a string at a determined number of intervals, at each indicating point
+split.xString(", ",5) - will split up a string at a determined number of intervals, in this case 5, at each indicating point, if you make a list before split.xString, you can assign the pieces to variable names
+
+format(x, '.5f') - cuts off a decimal at a determined number of places, in this case 5
+
+round(x, 5) - rounds a decimal to a determined number of places, in this case 5
+
+"\r\n" - carriage return, new line can be added to strings to signify the end of a line
 
 ### Random Number Tools
 import random - imports these commands
