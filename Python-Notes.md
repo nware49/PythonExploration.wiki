@@ -29,7 +29,7 @@ To convert an int to a string, say str(variable)
 
 Can convert most any to any type of variable
 
-+ "," + - called concatenation, it adds things to strings, and allows you to still reference variables while adding text
+Adding + "," + to a string is called concatenation, and it allows you to still reference variable values while adding text to the string
 
 variable[0:10] - slicing allows you to cut off characters in strings
 
