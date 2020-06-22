@@ -13,3 +13,9 @@
 - When writing data to a serial port, it must be converted to binary, or else the number is treated as a float that defines how many bytes of data are transferred
 - Basically, you need to transfer a binary string
 - There is a finicky issue where b"..." converts the whole line to a binary string
+- Instead of using b"..." to convert to bytes, .encode can be used to encode a string
+- This results in the absence of the b before your text when it is interpreted
+- Use .decode("utf-8") on the other side, this converts back to a string
+- "utf-8" is a common encoding number, it is useful for converting to bytes and back from it
+- ser.readline() can be used to read an entire line more efficiently, it is quicker and expends fewer resources looking for data
+- readline() looks for "\r\n" to stop reading the line
