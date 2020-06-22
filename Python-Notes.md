@@ -29,6 +29,11 @@ To convert an int to a string, say str(variable)
 
 Can convert most any to any type of variable
 
++ "," + - called concatenation, it adds things to strings, and allows you to still reference variables while adding text
+
+variable[0:10] - slicing allows you to cut off characters in strings
+
+
 ### Conditionals:
 Most if else statements are similar or the same
 
@@ -71,10 +76,6 @@ format(x, '.5f') - cuts off a decimal at a determined number of places, in this 
 round(x, 5) - rounds a decimal to a determined number of places, in this case 5
 
 "\r\n" - carriage return, new line can be added to strings to signify the end of a line
-
-+ "," + - called concatenation, it adds things to strings, and allows you to still reference variables while adding text
-
-variable[0:10] - slicing allows you to cut off characters in strings
 
 ### Random Number Tools
 import random - imports these commands
