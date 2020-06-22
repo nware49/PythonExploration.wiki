@@ -74,6 +74,8 @@ round(x, 5) - rounds a decimal to a determined number of places, in this case 5
 
 + "," + - called concatenation, it adds things to strings, and allows you to still reference variables while adding text
 
+variable[0:10] - slicing allows you to cut off characters in strings
+
 ### Random Number Tools
 import random - imports these commands
 
