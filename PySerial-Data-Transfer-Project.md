@@ -6,4 +6,5 @@
 - Needed to run receiving program first
 - Receiving program runs forever, looks for updates, or incoming data to the port
 - Run the sending program, and the sent data will be printed on the screen of the receiving program
-- May want to add an exit option to the second program, to break out of the forever loop
+- Added a Keyboard Interrupt feature, where Ctrl - C can be pressed, and the program will break out of the while loop and quit running. This feature was added to both programs.
+- 
