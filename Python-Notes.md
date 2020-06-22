@@ -72,6 +72,8 @@ round(x, 5) - rounds a decimal to a determined number of places, in this case 5
 
 "\r\n" - carriage return, new line can be added to strings to signify the end of a line
 
++ "," + - called concatenation, it adds things to strings, and allows you to still reference variables while adding text
+
 ### Random Number Tools
 import random - imports these commands
 
