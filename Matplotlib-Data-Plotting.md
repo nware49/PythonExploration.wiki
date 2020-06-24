@@ -15,4 +15,8 @@
 - Both csv and txt files can be used, as long as there is no space at the bottom
 
 ### Plotting Data from Program
-- I plan to incorporate this plotting program in my receiver program so that the csv step is skipped
+- So many constraints on the live data animation plotter
+- You create a task or thread of sorts with the animation thread, called FuncAnimation
+- Threads are made by saying def
+- To add new data, the append command is used
+- The program reads data and appends it to the x and y values, and the animation function displays it
