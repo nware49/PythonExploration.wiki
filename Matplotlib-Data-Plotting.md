@@ -10,6 +10,9 @@
 - Any type of numerical data can be plotted
 - Data is read from a txt file or csv file
 - There is a difficult discrepancy between the carriage return provided by txt files and by csv files, so I have yet to plot from csv files, but I will figure that out in the near future 
+- The problem was with the extra lines of space at the bottom of the file
+- Make sure that there is no extra space
+- Both csv and txt files can be used, as long as there is no space at the bottom
 
 ### Plotting Data from Program
-- I plan to incorporate this plotting program in my receiver program so that the csv step is skipped.
+- I plan to incorporate this plotting program in my receiver program so that the csv step is skipped
