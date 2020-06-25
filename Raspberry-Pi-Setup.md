@@ -9,6 +9,7 @@
 - Here you will install the recommended package
 - Follow the steps for installation, this will take a while
 - When finished, the Pi configuration tab will open, and you can set preferences like date and time, and change the password
+- Used this site to set up the Pi:[https://www.raspberrypi.org/help/noobs-setup/2/](https://www.raspberrypi.org/help/noobs-setup/2/)
 
 ### These are the programs I downloaded in order to get the Raspberry Pi running
 - SD Card Formatter - Used to initially format the 32GB micro SD card in the FAT format
