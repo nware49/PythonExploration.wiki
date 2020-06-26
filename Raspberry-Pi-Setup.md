@@ -15,3 +15,7 @@
 - SD Card Formatter - Used to initially format the 32GB micro SD card in the FAT format
 - NOOBS v3.4.0 (New Out of the Box System)
 - Recommended Package on the Internal Initial Setup Program
+
+### Configuring Serial Ports
+- Followed some instructions on this website [https://www.waveshare.com/wiki/2-CH_RS232_HAT](https://www.waveshare.com/wiki/2-CH_RS232_HAT)
+- After rebooting, the serial ports could be found at /dev/ttySC0 and /dev/ttySC1, where SC0 is Channel 1 on the Pi and SC1 is Channel 2
