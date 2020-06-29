@@ -1,4 +1,4 @@
-## Threading Method
+## The Threading Method
 - A way of creating separate tasks to run in parallel
 - Allows for more than one process to occur at a time
 - Could be thought of as another while loop or another main
