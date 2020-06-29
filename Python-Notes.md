@@ -46,24 +46,35 @@ while 1: - think of this as the joystick while loop in VEX
 while True: - another form of a while loop
 
 ### New Conditionals:
-with as
+with
+
+as
+
+not
+
+or
+
+and
 
 ### Exception Handling:
 try:
 
 except:
 
-Think of this as a complex if, else statement that can try some thing and find an error.
-I am unsure whether or not the try will actually apply to the program. I don't know if it will define something if you just try it. 
+Think of this as a complex if, else statement that can try some thing and find an error. These commands are very powerful, they can be the basis of the program, it is more than a try, it is a do if you can. Whatever is within the try will be executed, and only if errors arise will the except be referenced.
 
 ### Useful Terms and Statements
-import any - imports a library of files and commands
+import xAny - imports a library of files and commands
 
 print() - prints anything to the screen
 
 type() - will yield the type of a variable
 
 break - breaks out of a while loop
+
+continue - disregards rest of while loop and returns to top
+
+return - used in threads to terminate the thread and return to the main
 
 quit() - one way to end a program, good for except statements
 
@@ -75,18 +86,5 @@ format(x, '.5f') - cuts off a decimal at a determined number of places, in this 
 
 round(x, 5) - rounds a decimal to a determined number of places, in this case 5
 
-"\r\n" - carriage return, new line can be added to strings to signify the end of a line
-
-### Random Number Tools
-import random - imports these commands
-
-random.random() - between 0 and 1, float
-
-random.randint() - can specify range in parenthesis
-
-random.uniform() - can specify range in parenthesis
-
-
-
-
+"\r\n" - carriage return, new line This can be added to strings to signify the end of a line. The backslash causes itself and the character after it to be read as one character instead of two.
 
