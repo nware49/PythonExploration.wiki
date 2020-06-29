@@ -19,3 +19,7 @@
 - Communication with them after spawn is more difficult
 - Indicators should be added to terminate a thread
 - It would be helpful if I added exception handling to each thread, so that if the thread encounters an issue, it may return an error code or other readable message
+
+### Terminating Threads
+- A timeout can be used to kill a thread, when it expires, the thread will terminate
+- If a thread is a daemon thread, it will be terminated when the main is terminated
