@@ -20,3 +20,14 @@
 - Threads are made by saying def
 - To add new data, the append command is used
 - The program reads data and appends it to the x and y values, and the animation function displays it
+
+### Interpolation
+- Linear interpolation allows the graph of a data set to be extended between the points
+- Conceptually, you take the slope of the line between two points, and draw a line through it, and then find the value at some point on this line
+- This allows for approximations at values where data points are missing or not collected
+- The equation for the value on an interpolation is as follows
+
+yp = y0 + (((y1 - y0) / (x1 - x0)) * (xp - x0))
+
+- Essentially y = mx + b
+- This is a good way to find data from points in time when data was not collected, so in between intervals
