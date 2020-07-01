@@ -27,7 +27,7 @@
 - This allows for approximations at values where data points are missing or not collected
 - The equation for the value on an interpolation is as follows
 
-`yp = y0 + (((y1 - y0) / (x1 - x0)) * (xp - x0))`
+yp = y0 + (((y1 - y0) / (x1 - x0)) * (xp - x0))
 
 - Essentially y = mx + b
 - This is a good way to find data from points in time when data was not collected, so in between intervals
