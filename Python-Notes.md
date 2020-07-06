@@ -88,3 +88,4 @@ round(x, 5) - rounds a decimal to a determined number of places, in this case 5
 
 "\r\n" - carriage return, new line This can be added to strings to signify the end of a line. The backslash causes itself and the character after it to be read as one character instead of two.
 
+len() - returns the length of a variable, string, or list, which can be manipulated, for example you could drop the last few digits
