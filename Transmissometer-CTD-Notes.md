@@ -29,8 +29,10 @@ called 'XMISS CTD logs'.
 
 A prompt *should* appear that looks like
 
+<code>
 SBE 39
 S>
+</code>
 
 If it does not appear, try pressing Enter a couple times 
 to see if the CTD is on.
