@@ -18,3 +18,9 @@
 - I am using a list or a one dimensional array, the program calls it a collection or deque
 - If I had a two dimensional array, I could assign the values to this array and then refer to it
 - I was originally under the impression that if the two sensors could offer data at the same times, they would never be out of sync, and the times would never get out of alignment
+
+### Starting the CTD in Python
+- CTD is started with the startnow\r command
+- This can be send across the serial port to start the CTD
+- Fairly simple, however if the CTD is already running, it may throw an error
+- So, the code checks to see what the CTD is putting out, and if it needs to be started, the prompt is sent
