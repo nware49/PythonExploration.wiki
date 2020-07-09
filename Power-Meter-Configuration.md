@@ -1,4 +1,4 @@
-### Installed Packages
+### Installed Packages - Necessary
 - `sudo pip3 install ThorlabsPM100`
 - `sudo pip3 install python-usbtmc`
 - `sudo pip3 install pyusb`
@@ -15,7 +15,7 @@ Turns out that the file doesn't need to be changed, the port permissions just ne
 - `sudo chmod 666 /dev/usbtmc0`
 - This should appropriately alter the files
 
-### Process for Configuration
+### Process for Configuration - Critically Important
 - Open a terminal
 - `ls -l /dev`
 - Find usbtmc0
