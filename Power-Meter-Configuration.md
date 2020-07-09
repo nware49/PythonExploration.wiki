@@ -5,7 +5,8 @@
 
 Be sure to use sudo pip3 install, otherwise the packages will not be accessable by Python 3.
 
-### Program Modification - May or may not be necessary.
+### Program Modification - Unnecessary
+Turns out that the file doesn't need to be changed, the port permissions just need to be changed with the process at the bottom, this process is unneeded.
 - Open a terminal
 - Type `cd` followed by the location of the file that you want to alter to allow it to interact with the usb port
 - `ls -l`
