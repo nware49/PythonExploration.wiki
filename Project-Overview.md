@@ -3,10 +3,10 @@
 - Become familiar with Python Language through online tutorials and courses - [Python Intro Notes](https://github.com/nware49/PythonExploration/wiki/Python-Notes)
 - Install Python, pySerial, and other programs necessary for developing Python code - [pySerial Notes](https://github.com/nware49/PythonExploration/wiki/pySerial-Notes) - [KiTTY Notes](https://github.com/nware49/PythonExploration/wiki/KiTTY-Notes)
 - Write basic programs utilizing Python logic and commands, become familiar with attaining and manipulating data - [Serial Data Transfer Project](https://github.com/nware49/PythonExploration/wiki/PySerial-Data-Transfer-Project)
-- Utilize a Raspberry Pi to collect data and write it to a file[Raspberry Pi Setup](https://github.com/nware49/PythonExploration/wiki/Raspberry-Pi-Setup)
+- Utilize a Raspberry Pi to collect data and write it to a file - [Raspberry Pi Setup](https://github.com/nware49/PythonExploration/wiki/Raspberry-Pi-Setup)
 - Learn to collect data from sensors, and also go and retrieve data from sensors
 - Develop basic recovery measures within programming to overcome interferences and or alert user of issues
-- Learn to timestamp data, and create charts of data points
+- Learn to timestamp data, and create charts of data points - [Matplotlib Data Plotting](https://github.com/nware49/PythonExploration/wiki/Matplotlib-Data-Plotting)
 - Interpolate data in order to be able to determine relationships between data at time points
 - Solidify self recovery schematics, introduce power cycling sensors if connection is lost
 
