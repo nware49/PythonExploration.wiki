@@ -7,7 +7,7 @@
 - Learn to collect data from sensors, and also go and retrieve data from sensors - [Sensor Data Collection](https://github.com/nware49/PythonExploration/wiki/Sensor-Data-Collection-and-Interaction)
 - Develop basic recovery measures within programming to overcome interferences and or alert user of issues
 - Learn to timestamp data, and create charts of data points - [Matplotlib Data Plotting](https://github.com/nware49/PythonExploration/wiki/Matplotlib-Data-Plotting)
-- Interpolate data in order to be able to determine relationships between data at time points
+- Interpolate data in order to be able to determine relationships between data at time points - [Interpolation](https://github.com/nware49/PythonExploration/wiki/Interpolation-Method)
 - Solidify self recovery schematics, introduce power cycling sensors if connection is lost
 
 ### Second Stage - Creation of Web-Based User Interface (WUI)
