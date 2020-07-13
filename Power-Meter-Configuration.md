@@ -11,8 +11,8 @@ Be sure to use sudo pip3 install, otherwise the packages will not be accessable 
 - Find usbtmc0
 - Permissions need to be changed, so that it can be accessed by the program without using sudo command
 - Open a text editor with a sudo command
-- Find /etc/udev/rules.d/99-usbftdi.rules
-- Add this line to the text `SUBSYSTEM=="usb", ATTRS{idVendor}=="1313", MODE="0666"`
+- Find the rules file, in my case, on a Raspberry Pi it was: /etc/udev/rules.d/99-usbftdi.rules
+- Add this line to the text file `SUBSYSTEM=="usb", ATTRS{idVendor}=="1313", MODE="0666"`
 Note: idVendor will be the number of the device, in this case I found it in Chris McRaven's power meter code.
 - Save and reboot
 - Program should then run without the need for sudo command
