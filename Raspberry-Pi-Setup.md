@@ -19,3 +19,6 @@
 ### Configuring Serial Ports
 - Followed some instructions on this website [https://www.waveshare.com/wiki/2-CH_RS232_HAT](https://www.waveshare.com/wiki/2-CH_RS232_HAT)
 - After rebooting, the serial ports could be found at /dev/ttySC0 and /dev/ttySC1, where SC0 is Channel 1 on the Pi and SC1 is Channel 2
+
+### Pi IP Address
+I can't remember what it was, it was 192.168. .49, but I don't know the third number.
