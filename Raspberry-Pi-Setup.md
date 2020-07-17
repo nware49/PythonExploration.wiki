@@ -21,4 +21,12 @@
 - After rebooting, the serial ports could be found at /dev/ttySC0 and /dev/ttySC1, where SC0 is Channel 1 on the Pi and SC1 is Channel 2
 
 ### Pi IP Address
-I can't remember what it was, it was 192.168. .49, but I don't know the third number.
+192.168.2.49
+
+### Running Programs via Ethernet
+- Must enable SSH on the Raspberry P
+- To do this, Menu > Preferences > Raspberry Pi Configuration > Enable SSH
+- To log into the Pi, the login is: pi and the password is Shortstop49
+- To run a program, open the directory of the file, then use the python3 command to run the program.
+- Ex. `cd ~/Documents/PythonExploration/Multithreading/Finished Projects` and then `python3 TriSensorDataCollection.py`
+- This is the location of the data collection python program on the RPi
