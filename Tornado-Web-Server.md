@@ -7,4 +7,5 @@
 
 ### Plan for Non-blocking IO Tornado Web Server
 Three Sensors Feeding Data --> Collected in 3 Queues --> Queues Feed to While Loop --> While Loop does Interpolation --> While Loop Feeds to Web Server --> Web Server Feeds Data to User
+
 2Pac
