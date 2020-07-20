@@ -35,7 +35,11 @@ Things that need to happen:
 
 Outline: 
 Configure Sensors
+
 Configure Web Server
+
 Spawn Producer Threads
+
 Spawn While Loop Thread
+
 Open Web Server
