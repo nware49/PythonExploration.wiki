@@ -6,5 +6,5 @@
 - The inet: address + the port that the program is writing to is what to be put in a search bar to connect to the web server, plus a colon and the port number. Ex. 192.168.1.5:8888
 
 ### Plan for Non-blocking IO Tornado Web Server
-3 Sensors Feeding Data --> Collected in 3 Queues --> Queues Feed to While Loop --> While Loop does Interpolation --> While Loop Feeds to Web Server --> Web Server Feeds Data to User
-- 
+Three Sensors Feeding Data --> Collected in 3 Queues --> Queues Feed to While Loop --> While Loop does Interpolation --> While Loop Feeds to Web Server --> Web Server Feeds Data to User
+2Pac
