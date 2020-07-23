@@ -25,6 +25,7 @@ In theory, this is very similar to the project that I am working on, because the
 Program Outline: 
 
 Note: Once the Web Server is Started, the Main can No Longer Be Interacted With
+This is a result of the fact that the program must host the web socket, so an alternate thread must be spawned to host the web socket. The only way around spawning a new thread is to schedule callbacks, so that the program will go back and execute other things in between. 
 
 Things that need to happen: 
 - Ports and Sensors Initiated and Configured
@@ -40,6 +41,7 @@ Configure Web Server
 
 Spawn Producer Threads
 
-Spawn While Loop Thread
+Spawn Web Server Thread
 
-Open Web Server
+Start While Loop to Feed Data to Web Server
+
