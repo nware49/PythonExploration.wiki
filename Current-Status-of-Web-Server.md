@@ -15,6 +15,7 @@
 - As long as the program is running, you may access or close the web sessions with the program, and if you reload the page, the program will restart your session. 
 - Because the program operates a non-blocking IO WebSocket, there is no limit on the number of sessions that can be open at once.
 - The numbers displayed on the screen are no more than approximately 1 second behind live, as the only delay occurs while waiting for all sensors to provide a most recent data point.
+- The Web Server and program in general will run with any combination of sensors. Data will be fed to the web server, regardless of whether it is interpolated or not. If it is not interpolated, the samples will be no more than a second apart.
 ## Limitations
 - There are a few things that cannot be done when running the program. 
 - This does not mean that the program will be terminated, it just means that data may not be accurate or even received at all.
