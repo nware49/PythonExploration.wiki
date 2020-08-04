@@ -19,4 +19,5 @@
 - There are a few things that cannot be done when running the program. 
 - This does not mean that the program will be terminated, it just means that data may not be accurate or even received at all.
 - The power meter can be unplugged during operation, however if you plug it back in, it will not resume feeding data, because it's initialization sequence happens only once at the beginning of the program.
-- If you unplug the Transmissometer, the other two sensors will not be interpolated to the same time base, because the Transmissometer data stream provides this timeline.
+- The CTD can also be unplugged during operation, however if you plug it back in, it also will not resume feeding data, because it's initialization sequence happens only once at the beginning of the program.
+- If you unplug the transmissometer, the other two sensors will not be interpolated to the same time base, because the transmissometer data stream provides this timeline.
