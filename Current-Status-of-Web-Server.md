@@ -1,4 +1,5 @@
 # Capabilities
+Program Name: ThreadedWebServer.py HTML File: WebsiteLayout.html
 - Collects data from Transmissometer, CTD, and Power Meter
 - Logs Data in CSV Files on Raspberry Pi
 - File names start with the day on which they were collected
@@ -8,6 +9,16 @@
 - These files can be tracked live with an ethernet connection to the RPi through a terminal using join command? Maybe? I don't remember command name.
 - Pi IP Address: 192.168.2.49
 - Pi Logins:   username: pi   password: Shortstop49 (These can be used to connect to the Pi through a terminal)
+### Running the System
+- Connect the 13 Pin Out to the Ethernet/Power Switch Connector that we made
+- Close the connection between the Battery Power clips to complete the short. This will turn on the batteries.
+- Close the connection between the System Power clips to complete the short. This will give power to the Raspberry Pi and any connected sensors.
+- To run the program, you'll need to connect the ethernet cord to a computer or an ethernet switch. Then open a terminal.
+- To open the terminal, open kitty_portable.exe and select SSH. The address that you want to connect to is that of the Raspberry Pi, 192.168.2.49
+- Open the session, and you're going to want to find the program in the Tornado folder. I would suggest typing ls -l to look for the folder.
+- Once you are in the correct directory, you can run the program with the command python3 ThreadedWebServer.py
+- Running the program will initiate the sensors, and you can now access the Website.
+- To get to the website, type 192.168.2.49:8888 into a web browser. When it loads, data should flow to the website.
 ## Web Server Capability
 - After running the program "ThreadedWebServer.py" a web server can be accessed by opening 192.168.2.49:8888 on any web browser. 
 - Important: The device must be connected via ethernet to the Raspberry Pi
