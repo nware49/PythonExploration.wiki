@@ -1,5 +1,7 @@
 # Capabilities
 Program Name: ThreadedWebServer.py HTML File: WebsiteLayout.html
+
+The correct files can be found in the directory /pi/home/Tornado/
 - Collects data from Transmissometer, CTD, and Power Meter
 - Logs Data in CSV Files on Raspberry Pi
 - File names start with the day on which they were collected
