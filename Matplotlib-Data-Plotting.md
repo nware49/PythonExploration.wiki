@@ -31,3 +31,5 @@ yp = y0 + (((y1 - y0) / (x1 - x0)) * (xp - x0))
 
 - Essentially y = mx + b
 - This is a good way to find data from points in time when data was not collected, so in between intervals
+### For Displaying Encoded Images to HTML
+[Display Image in HTML Using JavaScript](https://bytenota.com/display-base64-image-in-html-using-javascript-and-jquery/)
