@@ -33,6 +33,6 @@ Note: idVendor will be the id number of the supplier, in this case it is that of
 - Using 1313 and 807b as the id numbers, they convert to 4883 and 32891, so the instrument init line should look like `instr =  usbtmc.Instrument(4883, 32891)`
 - This should successfully configure the Power Meter in python, it can then be used for data collection.
 
-##Existing Power Meter Info:
+## Existing Power Meter Info:
 PM100 - idVendor=0x1313, idProduct=0x8072, instr =  usbtmc.Instrument(4883, 32882)
 PM16-120 - idVendor=0x1313, idProduct=0x807b, instr =  usbtmc.Instrument(4883, 32891)
