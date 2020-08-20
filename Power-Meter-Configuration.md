@@ -35,4 +35,5 @@ Note: idVendor will be the id number of the supplier, in this case it is that of
 
 ## Existing Power Meter Info
 PM100 - idVendor=0x1313, idProduct=0x8072, instr =  usbtmc.Instrument(4883, 32882)
+
 PM16-120 - idVendor=0x1313, idProduct=0x807b, instr =  usbtmc.Instrument(4883, 32891)
