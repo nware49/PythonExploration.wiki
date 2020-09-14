@@ -1,3 +1,6 @@
+# Raspberry Pi Model
+- The RPi on the sensor module is a Raspberry Pi Model 3 B Plus Rev 1.3
+
 ### Setup Process
 - Download and install SD Card Formatter
 - Use a Micro SD Card adapter to plug in the SD card to the computer
@@ -24,7 +27,7 @@
 192.168.2.49
 
 ### Running Programs via Ethernet
-- Must enable SSH on the Raspberry P
+- Must enable SSH on the Raspberry Pi
 - To do this, Menu > Preferences > Raspberry Pi Configuration > Enable SSH
 - To log into the Pi, the login is: pi and the password is Shortstop49
 - To run a program, open the directory of the file, then use the python3 command to run the program.
