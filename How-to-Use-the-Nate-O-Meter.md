@@ -1,1 +1,4 @@
-# How to Use the Nate-O-Meter
+## Procedure
+
+- Plug in System Enable Plug
+- 
