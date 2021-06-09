@@ -1,5 +1,5 @@
 ## Using Nate-O-Meter
-### Setting the Date
+### Setting the Date and Collecting Data
 - Insert the "System Enable" Plug to Nate-o-Meter
 - Plug in ethernet to an ethernet switch
 - Once a connection has been established, open a Kitty or Putty terminal
