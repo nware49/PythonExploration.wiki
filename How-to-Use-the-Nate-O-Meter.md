@@ -12,7 +12,7 @@ Password: Shortstop49
 
 - Use this command sequence
 
-date 060902002021 *Date is in format month, day, time, year*
+date 060902002021 *(Date is in format month, day, time, year)*
 
 sudo reboot
 
