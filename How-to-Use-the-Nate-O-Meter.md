@@ -5,11 +5,17 @@
 - Once a connection has been established, open a Kitty or Putty terminal
 - Use 192.168.2.49 as the IP Address to open a SSH connection
 - Enter the username and password
+
 Username: pi
+
 Password: Shortstop49
+
 - Use this command sequence
+
 date 060902002021 *Date is in format month, day, time, year*
+
 sudo reboot
+
 - This will get the Nate-o-Meter on the correct time base so that the files will not be overwritten
 - To view the files, use the command:
 cd Tornado
